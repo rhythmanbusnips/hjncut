@@ -24,3 +24,4 @@ Derived from `risk-aware-trading-agents` (MIT, 2026).
 ---
 
 📡 Signals: [free trading signals — daily picks](https://194-242-56-10.sslip.io/m/gh)
+- 2026-12-19: maintenance note
